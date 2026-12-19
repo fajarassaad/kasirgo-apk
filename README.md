@@ -1,7 +1,7 @@
 # KASIRGO untuk Android
 
-Unduh: [kasirgo.apk](https://github.com/fajarassaad/kasirgo-apk/raw/main/kasirgo.apk)
+[Unduh kasirgo.apk](https://github.com/fajarassaad/kasirgo-apk/raw/main/kasirgo.apk)
 
-Versi saat ini: 0.1.1 (versionCode 123).
+Versi 0.1.6 (versionCode 128), 19 Desember 2026.
 
-Berkas `kasirgo.apk` ditimpa setiap rilis, jadi tautan di atas selalu versi terbaru.
+Berkas `kasirgo.apk` diperbarui setiap rilis agar tautan unduhan tetap sama.
